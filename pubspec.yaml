@@ -59,6 +59,7 @@ dependencies:
   place_picker_google: 0.0.18
   google_geocoding_api: ^1.4.1
   internet_connection_checker: ^1.0.0+1
+  objectbox: ^4.3.0
 
 
 
@@ -77,6 +78,7 @@ dev_dependencies:
   auto_route_generator: ^10.2.3
   flutter_launcher_icons: ^0.14.4
   flutter_native_splash: ^2.4.6
+  objectbox_generator: ^4.3.0
 
 
   # The "flutter_lints" package below contains a set of recommended lints to
@@ -140,3 +142,7 @@ assets:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+scripts:
+  build: fvm dart run build_runner build --delete-conflicting-outputs
+  watch: fvm dart run build_runner watch --delete-conflicting-outputs

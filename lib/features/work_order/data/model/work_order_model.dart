@@ -1,5 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-
+import 'package:objectbox/objectbox.dart';
 import '../../domain/entities/work_order_entity.dart';
 
 part 'work_order_model.freezed.dart';
@@ -7,8 +7,9 @@ part 'work_order_model.g.dart';
 
 @freezed
 abstract class WorkOrderModel with _$WorkOrderModel {
+  @Entity(realClass: WorkOrderModel)
   const factory WorkOrderModel({
-    required int id,
+    @Id(assignable: true) @Default(0) int id,
     required String title,
     required String customId,
     required String materials,
