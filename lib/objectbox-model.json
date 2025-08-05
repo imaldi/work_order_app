@@ -1,0 +1,122 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:2981740351942853247",
+      "lastPropertyId": "19:3751443195271332482",
+      "name": "WorkOrderModel",
+      "properties": [
+        {
+          "id": "1:6277916144298763970",
+          "name": "id",
+          "type": 6,
+          "flags": 129
+        },
+        {
+          "id": "2:8764078476395993196",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:2246444509542036472",
+          "name": "customId",
+          "type": 9
+        },
+        {
+          "id": "4:4029286221113338739",
+          "name": "materials",
+          "type": 9
+        },
+        {
+          "id": "5:556332279908307503",
+          "name": "photoPath",
+          "type": 9
+        },
+        {
+          "id": "6:3042740698170587113",
+          "name": "attachmentPath",
+          "type": 9
+        },
+        {
+          "id": "7:1576964371085316519",
+          "name": "description",
+          "type": 9
+        },
+        {
+          "id": "8:6212478350987300544",
+          "name": "priority",
+          "type": 9
+        },
+        {
+          "id": "9:8096216469450949436",
+          "name": "status",
+          "type": 9
+        },
+        {
+          "id": "10:1843306281379345796",
+          "name": "dueDate",
+          "type": 9
+        },
+        {
+          "id": "11:8894230962055455843",
+          "name": "scheduledStart",
+          "type": 9
+        },
+        {
+          "id": "12:7115403439642344008",
+          "name": "scheduledEnd",
+          "type": 9
+        },
+        {
+          "id": "13:5527562284209710007",
+          "name": "createdAt",
+          "type": 9
+        },
+        {
+          "id": "14:2522476947370216785",
+          "name": "technicianId",
+          "type": 6
+        },
+        {
+          "id": "15:5292176132966776735",
+          "name": "groupId",
+          "type": 6
+        },
+        {
+          "id": "16:1659896755523342005",
+          "name": "address",
+          "type": 9
+        },
+        {
+          "id": "17:2109219730257530601",
+          "name": "location",
+          "type": 9
+        },
+        {
+          "id": "18:8818902007649965572",
+          "name": "latitude",
+          "type": 8
+        },
+        {
+          "id": "19:3751443195271332482",
+          "name": "longitude",
+          "type": 8
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:2981740351942853247",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
